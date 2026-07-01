@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tree Removal in Bronx, NY | M&M Tree Removal Corp</title>
+<meta name="description" content="Affordable, reliable tree removal in the Bronx, NY. M&M Tree Removal Corp offers tree cutting, tree service, and emergency tree removal. Call 347-344-5681.">
+<meta name="keywords" content="Tree Removal, Affordable Tree Removal, Tree Service, Tree Removal Service, Tree Cutting, Emergency Tree Removal">
+<link rel="icon" href="https://www.mmtreecutting.com/images/logo.png">
+<style>
+  :root{
+    --bark: #2b231b;
+    --bark-deep: #1c1712;
+    --canopy: #2f5233;
+    --canopy-deep: #1e3a23;
+    --moss: #6b8f3f;
+    --sawdust: #f4ede1;
+    --amber: #d98324;
+    --amber-deep: #b3651a;
+    --cream: #faf6ef;
+    --line: rgba(43,35,27,0.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+    background: var(--cream);
+    color: var(--bark);
+    line-height:1.6;
+  }
+  h1,h2,h3,h4{
+    font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+    color: var(--canopy-deep);
+    line-height:1.15;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit;}
+  .container{max-width:1140px; margin:0 auto; padding:0 24px;}
+
+  /* ---- Header ---- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background: var(--cream);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 24px; max-width:1140px; margin:0 auto;
+  }
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none;}
+  .brand img{height:48px; width:auto;}
+  .brand-name{font-family:'Fraunces',serif; font-weight:600; font-size:1.15rem; color:var(--canopy-deep);}
+  nav ul{list-style:none; display:flex; gap:28px;}
+  nav a{text-decoration:none; font-weight:600; font-size:0.95rem; color:var(--bark); position:relative;}
+  nav a:hover{color:var(--canopy);}
+  .call-btn{
+    background:var(--amber); color:#fff; padding:10px 20px; border-radius:3px;
+    font-weight:700; text-decoration:none; white-space:nowrap; font-size:0.95rem;
+    box-shadow:0 2px 0 var(--amber-deep);
+  }
+  .call-btn:hover{background:var(--amber-deep);}
+  .menu-toggle{display:none; background:none; border:none; font-size:1.6rem; color:var(--canopy-deep); cursor:pointer;}
+
+  /* ---- Hero ---- */
+  .hero{
+    position:relative;
+    background: linear-gradient(160deg, var(--canopy-deep) 0%, var(--canopy) 55%, var(--bark) 130%);
+    color:#fff;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      radial-gradient(circle at 85% 20%, rgba(217,131,36,0.18), transparent 45%),
+      repeating-linear-gradient(115deg, rgba(255,255,255,0.025) 0 2px, transparent 2px 26px);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;
+    display:grid; grid-template-columns: 1.1fr 0.9fr; gap:48px; align-items:center;
+    padding:84px 24px 96px; max-width:1140px; margin:0 auto;
+  }
+  .eyebrow{
+    display:inline-block; text-transform:uppercase; letter-spacing:0.14em; font-size:0.78rem;
+    font-weight:700; color:var(--sawdust); background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.25); padding:6px 14px; border-radius:999px; margin-bottom:20px;
+  }
+  .hero h1{font-size:2.9rem; color:#fff; font-weight:600; margin-bottom:18px;}
+  .hero h1 span{color:var(--amber);}
+  .hero p.lead{font-size:1.15rem; color:rgba(255,255,255,0.85); max-width:50ch; margin-bottom:30px;}
+  .hero-ctas{display:flex; gap:16px; flex-wrap:wrap;}
+  .btn-primary{
+    background:var(--amber); color:#fff; padding:15px 28px; border-radius:3px; font-weight:700;
+    text-decoration:none; font-size:1.02rem; box-shadow:0 3px 0 var(--amber-deep);
+  }
+  .btn-primary:hover{background:var(--amber-deep);}
+  .btn-ghost{
+    border:1.5px solid rgba(255,255,255,0.5); color:#fff; padding:14px 26px; border-radius:3px;
+    font-weight:700; text-decoration:none; font-size:1.02rem;
+  }
+  .btn-ghost:hover{background:rgba(255,255,255,0.1);}
+  .hero-figure{
+    position:relative; border-radius:6px; overflow:hidden;
+    border:6px solid rgba(255,255,255,0.12);
+    box-shadow:0 30px 60px -20px rgba(0,0,0,0.6);
+  }
+  .hero-figure img{width:100%; height:380px; object-fit:cover;}
+  .ring-badge{
+    position:absolute; bottom:-26px; left:-26px;
+    background:var(--cream); color:var(--canopy-deep); border-radius:50%;
+    width:108px; height:108px; display:flex; align-items:center; justify-content:center;
+    flex-direction:column; text-align:center; font-family:'Fraunces',serif; font-weight:700;
+    box-shadow:0 10px 24px rgba(0,0,0,0.25); border:3px solid var(--amber);
+    font-size:0.8rem; line-height:1.1;
+  }
+  .ring-badge strong{font-size:1.5rem; display:block;}
+
+  .trust-bar{
+    background:var(--bark-deep); color:var(--sawdust); padding:14px 0;
+  }
+  .trust-bar .container{
+    display:flex; flex-wrap:wrap; gap:24px; justify-content:space-between; align-items:center;
+    font-size:0.92rem;
+  }
+  .trust-bar .item{display:flex; align-items:center; gap:8px;}
+  .trust-bar .dot{color:var(--amber); font-size:1.1rem;}
+
+  section{padding:80px 0;}
+  .section-head{max-width:640px; margin:0 auto 48px; text-align:center;}
+  .section-head .eyebrow-line{
+    color:var(--moss); text-transform:uppercase; letter-spacing:0.14em; font-weight:700; font-size:0.8rem; margin-bottom:10px;
+  }
+  .section-head h2{font-size:2.1rem;}
+  .section-head p{color:#4a4136; margin-top:12px;}
+
+  /* ---- About ---- */
+  .about{background:#fff;}
+  .about-grid{display:grid; grid-template-columns: 0.9fr 1.1fr; gap:56px; align-items:center;}
+  .about-grid img{border-radius:6px; box-shadow:0 18px 40px -18px rgba(43,35,27,0.35);}
+  .about-text .eyebrow-line{color:var(--moss); text-transform:uppercase; letter-spacing:0.14em; font-weight:700; font-size:0.8rem; margin-bottom:10px;}
+  .about-text h2{font-size:2rem; margin-bottom:16px;}
+  .about-text p{color:#4a4136; margin-bottom:14px;}
+  .about-list{list-style:none; margin-top:20px; display:grid; gap:10px;}
+  .about-list li{display:flex; gap:10px; align-items:flex-start; font-weight:600; color:var(--bark);}
+  .about-list li::before{content:"🌲"; flex-shrink:0;}
+
+  /* ---- Services ---- */
+  .services{background:var(--sawdust);}
+  .service-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .service-card{
+    background:#fff; border:1px solid var(--line); border-radius:6px; padding:30px 26px;
+    transition:transform 0.2s ease, box-shadow 0.2s ease;
+    position:relative; overflow:hidden;
+  }
+  .service-card::before{
+    content:""; position:absolute; left:0; top:0; bottom:0; width:4px; background:var(--moss);
+  }
+  .service-card:hover{transform:translateY(-4px); box-shadow:0 16px 30px -16px rgba(43,35,27,0.3);}
+  .service-card .icon{
+    width:50px; height:50px; border-radius:50%; background:var(--canopy-deep); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin-bottom:16px;
+  }
+  .service-card h3{font-size:1.18rem; margin-bottom:10px; color:var(--canopy-deep);}
+  .service-card p{color:#4a4136; font-size:0.96rem;}
+
+  /* ---- Why choose ---- */
+  .why{background:var(--canopy-deep); color:#fff;}
+  .why .section-head h2{color:#fff;}
+  .why .section-head p{color:rgba(255,255,255,0.78);}
+  .why .eyebrow-line{color:var(--amber);}
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:22px;}
+  .why-card{
+    background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12);
+    border-radius:6px; padding:28px 22px; text-align:left;
+  }
+  .why-card .num{font-family:'Fraunces',serif; color:var(--amber); font-size:1.6rem; font-weight:700; margin-bottom:10px; display:block;}
+  .why-card h3{color:#fff; font-size:1.08rem; margin-bottom:8px;}
+  .why-card p{color:rgba(255,255,255,0.75); font-size:0.93rem;}
+
+  /* ---- CTA strip ---- */
+  .cta-strip{
+    background:var(--amber); color:#fff; padding:46px 0;
+  }
+  .cta-strip .container{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;}
+  .cta-strip h3{color:#fff; font-size:1.5rem;}
+  .cta-strip p{color:rgba(255,255,255,0.9);}
+  .cta-strip .btn-primary{background:var(--bark-deep); box-shadow:0 3px 0 #0d0a07;}
+  .cta-strip .btn-primary:hover{background:#000;}
+
+  /* ---- FAQ ---- */
+  .faq{background:#fff;}
+  .faq-list{max-width:780px; margin:0 auto; display:grid; gap:14px;}
+  .faq-item{border:1px solid var(--line); border-radius:6px; overflow:hidden; background:var(--cream);}
+  .faq-item summary{
+    cursor:pointer; list-style:none; padding:20px 24px; font-weight:700; color:var(--canopy-deep);
+    display:flex; justify-content:space-between; align-items:center; gap:16px; font-size:1.02rem;
+  }
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+"; font-size:1.4rem; color:var(--amber); flex-shrink:0; transition:transform 0.2s ease;}
+  .faq-item[open] summary::after{transform:rotate(45deg);}
+  .faq-item .faq-body{padding:0 24px 22px; color:#4a4136;}
+
+  /* ---- Contact ---- */
+  .contact{background:var(--sawdust);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:stretch;}
+  .contact-card{
+    background:#fff; border-radius:6px; padding:36px; border:1px solid var(--line);
+  }
+  .contact-card h3{font-size:1.3rem; margin-bottom:18px;}
+  .contact-row{display:flex; gap:14px; margin-bottom:18px; align-items:flex-start;}
+  .contact-row .ic{
+    width:38px; height:38px; border-radius:50%; background:var(--canopy-deep); color:#fff;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1rem;
+  }
+  .contact-row a{text-decoration:none; font-weight:600; color:var(--canopy-deep);}
+  .contact-row span{display:block; font-size:0.85rem; color:#6b6254; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:2px;}
+  .map-frame{border-radius:6px; overflow:hidden; border:1px solid var(--line); min-height:340px;}
+  .map-frame iframe{width:100%; height:100%; min-height:340px; border:0;}
+
+  footer{
+    background:var(--bark-deep); color:rgba(255,255,255,0.7); padding:34px 0; font-size:0.88rem;
+  }
+  footer .container{display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; align-items:center;}
+  footer a{color:var(--amber); text-decoration:none;}
+  footer .kw{color:rgba(255,255,255,0.45); font-size:0.8rem; margin-top:6px;}
+
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .about-grid, .contact-grid{grid-template-columns:1fr;}
+    .service-grid{grid-template-columns:1fr 1fr;}
+    .why-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:680px){
+    nav ul{position:fixed; top:78px; left:0; right:0; background:var(--cream); flex-direction:column;
+      padding:20px 24px; border-bottom:1px solid var(--line); display:none; gap:16px;}
+    nav ul.open{display:flex;}
+    .menu-toggle{display:block;}
+    .call-btn{font-size:0.85rem; padding:9px 14px;}
+    .hero h1{font-size:2.1rem;}
+    .service-grid{grid-template-columns:1fr;}
+    .why-grid{grid-template-columns:1fr;}
+    .trust-bar .container{justify-content:flex-start; gap:14px;}
+    .cta-strip .container{flex-direction:column; text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a class="brand" href="#home">
+      <img src="https://www.mmtreecutting.com/images/logo.png" alt="M&M Tree Removal Corp logo">
+      <span class="brand-name">M&amp;M Tree Removal Corp</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="call-btn" href="tel:3473445681">Call 347-344-5681</a>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">Bronx, NY &amp; Surrounding Areas</span>
+      <h1>Affordable <span>Tree Removal</span> You Can Count On</h1>
+      <p class="lead">M&amp;M Tree Removal Corp delivers safe, fast, and affordable tree removal, tree cutting, and emergency tree service across the Bronx — done right the first time.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="tel:3473445681">Call 347-344-5681</a>
+        <a class="btn-ghost" href="#contact">Get a Free Estimate</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://www.mmtreecutting.com/images/about-us.jpg" alt="M&M Tree Removal Corp crew at work">
+      <div class="ring-badge"><strong>24/7</strong>Emergency<br>Service</div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-bar">
+  <div class="container">
+    <div class="item"><span class="dot">●</span> Licensed &amp; Insured Tree Removal</div>
+    <div class="item"><span class="dot">●</span> Same-Day Emergency Response</div>
+    <div class="item"><span class="dot">●</span> Serving the Bronx, NY</div>
+    <div class="item"><span class="dot">●</span> Upfront, Affordable Pricing</div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <img src="https://www.mmtreecutting.com/images/about-us.jpg" alt="About M&M Tree Removal Corp">
+    <div class="about-text">
+      <div class="eyebrow-line">About Us</div>
+      <h2>Bronx's Trusted Name in Tree Removal</h2>
+      <p>M&amp;M Tree Removal Corp has built a reputation across the Bronx for honest, affordable tree removal and dependable tree service. From a single backyard tree to large-scale tree cutting jobs, our crew brings the right equipment and the right experience to every property.</p>
+      <p>We know trees don't wait for a convenient time to fail — that's why we keep our schedule open for emergency tree removal whenever storms, disease, or damage put your home at risk.</p>
+      <ul class="about-list">
+        <li>Local, Bronx-based tree removal team</li>
+        <li>Transparent, affordable pricing on every job</li>
+        <li>Equipped for residential and commercial tree service</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow-line">What We Do</div>
+      <h2>Our Services</h2>
+      <p>From routine tree cutting to urgent storm cleanup, M&amp;M Tree Removal Corp handles every job with the same care, speed, and affordable pricing.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="icon">🌳</div>
+        <h3>Tree Removal</h3>
+        <p>Safe, full-service tree removal for trees of any size, handled by an experienced Bronx crew using proper rigging and equipment.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">💲</div>
+        <h3>Affordable Tree Removal</h3>
+        <p>Upfront, fair pricing with no hidden fees — quality tree removal that fits your budget without cutting corners on safety.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🪓</div>
+        <h3>Tree Cutting</h3>
+        <p>Precise tree cutting and trimming to keep your property safe, healthy, and looking its best year-round.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🛠️</div>
+        <h3>Tree Service</h3>
+        <p>Full-spectrum tree service including pruning, stump grinding, and routine maintenance for homes and businesses.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">📋</div>
+        <h3>Tree Removal Service</h3>
+        <p>End-to-end tree removal service — from inspection and quote to cleanup and debris removal — all handled by one trusted team.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">⚡</div>
+        <h3>Emergency Tree Removal</h3>
+        <p>Storm damage or a tree threatening your property? We offer fast emergency tree removal to protect your home and family.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow-line">Why Us</div>
+      <h2>Why Choose M&amp;M Tree Removal Corp?</h2>
+      <p>Bronx homeowners and businesses trust us because we treat every property like our own — showing up on time, working safely, and standing behind every tree removal, tree cutting, and emergency call we take. From the first phone call to the final cleanup, you'll always know what to expect and what it will cost.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <span class="num">01</span>
+        <h3>Local Bronx Experts</h3>
+        <p>We've worked on properties throughout the Bronx for years, so we know the neighborhoods, local permitting rules, and the common tree species and risks specific to this area.</p>
+      </div>
+      <div class="why-card">
+        <span class="num">02</span>
+        <h3>Affordable, Honest Pricing</h3>
+        <p>You get a clear, written estimate before any work starts — no inflated quotes, no hidden fees, and no surprise charges once the job is finished.</p>
+      </div>
+      <div class="why-card">
+        <span class="num">03</span>
+        <h3>Fast Emergency Response</h3>
+        <p>A storm-damaged or fallen tree can't wait. Our crew is ready to respond quickly, day or night, to remove hazards before they cause further damage.</p>
+      </div>
+      <div class="why-card">
+        <span class="num">04</span>
+        <h3>Safety-First Crew</h3>
+        <p>Our team is trained, licensed, and insured, using proper rigging and equipment on every job to protect your property, your neighbors, and our crew.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-strip">
+  <div class="container">
+    <div>
+      <h3>Need a tree removed fast?</h3>
+      <p>Whether it's a hazardous limb, a storm-damaged tree, or routine tree cutting, our Bronx crew is ready to help. Call now for a free, no-obligation estimate and same-day scheduling when you need it most.</p>
+    </div>
+    <a class="btn-primary" href="tel:3473445681">Call 347-344-5681</a>
+  </div>
+</div>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow-line">Questions</div>
+      <h2>Frequently Asked Questions</h2>
+      <p>Answers to common questions about tree removal, tree cutting, and our affordable tree service in the Bronx. Don't see your question here? Call 347-344-5681 and we'll be glad to help.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>How much does tree removal cost?</summary>
+        <div class="faq-body">The cost of tree removal depends on the tree's size, location, and condition. We offer affordable tree removal with free, no-obligation estimates so you know the price before any work begins.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Do you offer emergency tree removal?</summary>
+        <div class="faq-body">Yes. M&amp;M Tree Removal Corp provides emergency tree removal for storm damage, fallen trees, and hazardous limbs threatening your property — call us anytime at 347-344-5681.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Are you licensed and insured for tree cutting?</summary>
+        <div class="faq-body">Yes, our team is fully licensed and insured for all tree removal and tree cutting work, giving you peace of mind on every job, residential or commercial.</div>
+      </details>
+      <details class="faq-item">
+        <summary>What areas do you provide tree service in?</summary>
+        <div class="faq-body">We proudly provide tree removal service throughout the Bronx, NY and surrounding areas, including 3800 Putnam Ave W Ste 1 and the neighboring communities.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Do you clean up debris after tree removal?</summary>
+        <div class="faq-body">Absolutely. Every tree removal service includes full cleanup and debris hauling, so your property is left tidy once the job is complete.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow-line">Get In Touch</div>
+      <h2>Contact Information</h2>
+      <p>Reach out for a free estimate on tree removal, tree cutting, or emergency tree service in the Bronx. Call, visit us, or find us on the map below — we respond quickly to every request.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>M&amp;M Tree Removal Corp</h3>
+        <div class="contact-row">
+          <div class="ic">📍</div>
+          <div>
+            <span>Address</span>
+            <a href="https://www.google.com/maps?cid=15233596789067481607" target="_blank" rel="noopener">3800 Putnam Ave W Ste 1, Bronx, NY 10463</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="ic">📞</div>
+          <div>
+            <span>Phone</span>
+            <a href="tel:3473445681">347-344-5681</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="ic">🌐</div>
+          <div>
+            <span>Website</span>
+            <a href="http://www.mmtreecutting.com/" target="_blank" rel="noopener">www.mmtreecutting.com</a>
+          </div>
+        </div>
+        <a class="btn-primary" href="tel:3473445681" style="display:inline-block; margin-top:10px;">Call Now for a Free Estimate</a>
+      </div>
+      <div class="map-frame">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2517.5999573775016!2d-73.8985512!3d40.884890299999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c235f15ac28b3d%3A0xd3689b918fe60207!2sM%26M%20Tree%20Removal%20Corp!5e1!3m2!1sen!2s!4v1782826319724!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>
+      <div>© <span id="year"></span> M&amp;M Tree Removal Corp. All rights reserved.</div>
+      <div class="kw">Tree Removal | Affordable Tree Removal | Tree Service | Tree Removal Service | Tree Cutting | Emergency Tree Removal</div>
+    </div>
+    <a href="tel:3473445681">347-344-5681</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const toggle = document.getElementById('menuToggle');
+  const navList = document.getElementById('navList');
+  toggle.addEventListener('click', () => navList.classList.toggle('open'));
+  navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navList.classList.remove('open')));
+</script>
+
+</body>
+</html>
